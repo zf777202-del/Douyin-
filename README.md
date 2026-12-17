@@ -1,6 +1,6 @@
 # 抖音知识点分类索引
 
-源：~/workspace/downloads/*.md 约101份分析。按14类整理，每类一个Skill，含真实知识点（提示词原文/数值/步骤/坑）+来源列表。未上传GitHub。
+源：用户分享的抖音视频/图文知识点，按分类整理成可直接调用的Skill（不是复制粘贴：含输入、流程、模板、铁律、自检）。初始14类约345条知识点，2026-12-18凌晨增量5个，共19个Skill。仓库：https://github.com/zf777202-del/Douyin-
 
 | 类 | Skill | 知识点 | 来源视频/文件 |
 |---|---|---:|---|
@@ -19,8 +19,21 @@
 | 工具核查 | tool-vetting-github | 20 | AI科技加速、阿博粒三条、导演Skill两条、arjun988、网盘清单、MJ V9（9） |
 | 垂类格式 | country-map-video | 20 | 地图两号、SloMo足球、足球解说调研、海蓝、thinktide0、WhyItSucks（7） |
 
-合计14类，核心知识点约345条。Skill在 ~/workspace/custom-skills/<名>/SKILL.md。
+合计初始14类，核心知识点约345条。
+
+## 2026-12-18 增量（5个）
+| 类 | Skill | 来源 | 状态 |
+|---|---|---|---|
+| 情绪演戏 | acting-emotion-control | AI角色演戏防翻车手册+炸炸三招+沐沐36微表情库 | ⏳未实测，表情库4图在 assets/expression-library/ |
+| 打斗分镜 | combat-director | manju-laoli sd-combat-engine（只取增量） | ⏳未实测 |
+| 内心独白 | inner-monologue-chibi | 江岚AIGC Q版小人内心独白 | ⏳未实测，可直接调用 |
+| 技能索引 | whitelang-skill-index | White Lang飞书技能分享（视频17+图片6） | ⏳索引，附件未下载，付费项勿白嫖 |
+| 技能索引 | sansanye-skill-index | SansanYe韩剧紧急救援 | ⏳索引，百度网盘包待下载 |
+
+另：起点AI 6种运镜、VibePaper 6种高级运镜已合并进 camera-language-aigc；BJD瓷感皮肤已合并进 character-design-refs。
+
+规则：每次提到漫剧，先询问要不要调用Skill，不默认调用。
 
 ## 用过标记
 ✅ 已实际用过：camera-language-aigc（沈京墨提示词）、storyboard-blocking（分镜）、character-design-refs（角色图）、ai-short-drama-production（满山宝光/沈京墨）、puppet-animation-2d（毒老板/火柴人）、viral-account-formula（爆款拆解）、tool-vetting-github（工具核查）、country-map-video（汽车样片）、blender-bpy-modeling（女人建模/雪谷）、style-prompt-framework（刚整理未实测）
-⏳ 未实测：lighting-cinematography、voice-dubbing-ai、white-model-previz、scene-consistency
+⏳ 未实测：lighting-cinematography、voice-dubbing-ai、white-model-previz、scene-consistency、acting-emotion-control、combat-director、inner-monologue-chibi、whitelang-skill-index、sansanye-skill-index
