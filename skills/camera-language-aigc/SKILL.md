@@ -82,3 +82,12 @@ description: AIGC镜头语言：构图焦段景深运镜视点画幅速度画外
 - ~/workspace/downloads/zhumeng-churhua-analysis.md（出入画对位）
 - ~/workspace/downloads/liudajian-dialogue-12-shots-analysis.md（对话12镜头）
 另：全文旧版 ~/memory/topics/aigc-camera-language.md；分镜衔接见 storyboard-blocking，布光见 lighting-cinematography。
+
+## 6种电影运镜（起点AI，27秒）
+- 升镜头：人物登场更有气势，低到高揭示
+- 倒退跟拍：摄影机后退人物前进，观众跟人物进入故事
+- 甩镜头：快速横甩转移注意力，连接两个主体/空间
+- 推镜头：放大人物情绪增强戏剧张力
+- 希区柯克变焦：推拉+变焦反向，空间压缩表现内心震惊
+- 拉镜头：揭示环境，人物在空间中变小显孤独/格局
+用法：每镜选一种写清方向速度目的，禁多运镜叠加抽搐。
