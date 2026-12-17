@@ -1,0 +1,26 @@
+# 抖音知识点分类索引
+
+源：~/workspace/downloads/*.md 约101份分析。按14类整理，每类一个Skill，含真实知识点（提示词原文/数值/步骤/坑）+来源列表。未上传GitHub。
+
+| 类 | Skill | 知识点 | 来源视频/文件 |
+|---|---|---:|---|
+| 镜头运镜 | camera-language-aigc | 47 | AIGC镜头语言、观众坐在哪、川树8运镜、荷兰角、逐梦出入画、刘大健对话12镜（6） |
+| 分镜衔接 | storyboard-blocking | 45 | 阿泽15组、EagerRyu、花眼凡人拉片、星海52镜、离开洛杉矶179镜、县委大院130镜（6） |
+| 角色定妆 | character-design-refs | 33 | 桃子6脸、星衢8脸、知予9发型、狗哥身材、申鹤、呆呆鸟/鼠鼠/山海/星海/离开洛杉矶人物、无情三视图、两份完整提示词、马丁（15） |
+| 风格提示词 | style-prompt-framework | 21 | 凌大壮、墨影复刻、橙橙MJ V9、Ai漫剧森（4） |
+| 布光 | lighting-cinematography（新建） | 15 | 留白10种布光、镜头语言（2） |
+| 导演指令配音 | voice-dubbing-ai | 24 | 马丁4指令、马丁超写实、狒狒/多米导演Skill、Ksr获奖片（5） |
+| 白模走位 | white-model-previz | 20 | 居鲁仕白模、刺猬星球调度图、汤姆3D剖面、阿波勒忒修思片场、拾光野社、TapNow（6） |
+| Blender Agent | blender-bpy-modeling | 18+原有 | 阿博粒Agent/云端/Fable5.2、arjun988、yuyu Neon、枕白鹿豆包、朝忆Strand、白头AnyHair（8） |
+| 场景一致性 | scene-consistency（新建） | 19 | 汤姆剖面、野猪Seedance、刺猬星球、实拍片场（4） |
+| AI短剧管线 | ai-short-drama-production | 23 | 圆子六阶段、无情20分钟、沈京墨清单、山野杏林、许长河65集、三大纲、满山宝光、星海、离开洛杉矶、网盘清单（12） |
+| 2D动画 | puppet-animation-2d | 20 | 人偶调研、AI操作动画软件、开源动画、BornLikeThis做法、CartoonKit、Sen包、YT教程/评论（8） |
+| 爆款公式 | viral-account-formula | 20 | BornLikeThis、墨影、海蓝撒哈拉、ytqhohpdm8、thinktide0 17条、lecartographe75条、svendao8条（8） |
+| 工具核查 | tool-vetting-github | 20 | AI科技加速、阿博粒三条、导演Skill两条、arjun988、网盘清单、MJ V9（9） |
+| 垂类格式 | country-map-video | 20 | 地图两号、SloMo足球、足球解说调研、海蓝、thinktide0、WhyItSucks（7） |
+
+合计14类，核心知识点约345条。Skill在 ~/workspace/custom-skills/<名>/SKILL.md。
+
+## 用过标记
+✅ 已实际用过：camera-language-aigc（沈京墨提示词）、storyboard-blocking（分镜）、character-design-refs（角色图）、ai-short-drama-production（满山宝光/沈京墨）、puppet-animation-2d（毒老板/火柴人）、viral-account-formula（爆款拆解）、tool-vetting-github（工具核查）、country-map-video（汽车样片）、blender-bpy-modeling（女人建模/雪谷）、style-prompt-framework（刚整理未实测）
+⏳ 未实测：lighting-cinematography、voice-dubbing-ai、white-model-previz、scene-consistency
