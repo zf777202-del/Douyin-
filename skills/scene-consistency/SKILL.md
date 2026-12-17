@@ -31,3 +31,6 @@ description: 场景一致性：3D剖面场景图、等轴测微缩沙盘roombox�
 - ~/workspace/downloads/wildboar-seedance-analysis.md
 - ~/workspace/downloads/ciwei-planet-blocking-analysis.md
 - ~/workspace/downloads/abolitesixiu-ai-set-analysis.md
+
+## 场景固定四视图（画镜）
+原图→反向平视参考图→45°斜俯视全景→90°上帝视角平面图，后图参考前图生成，逐张核对物品位置一致，锁场景空间。

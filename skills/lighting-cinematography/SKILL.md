@@ -29,3 +29,6 @@ description: 电影级布光提示词：伦勃朗光顶光底光侧光逆光硬�
 ## 来源文件（2）
 - ~/workspace/downloads/liubai-lighting-analysis.md（10种布光原文描述）
 - ~/workspace/downloads/aigc-camera-language.md（构图焦段运镜景深，光影配合；无光线专节见上注）
+
+## 光源库（画镜）
+伦勃朗光侧前上45°单侧打光对侧弱补，室内叙事。按场景选光位方向强弱色温写进提示词。
