@@ -37,3 +37,18 @@
 ## 用过标记
 ✅ 已实际用过：camera-language-aigc（沈京墨提示词）、storyboard-blocking（分镜）、character-design-refs（角色图）、ai-short-drama-production（满山宝光/沈京墨）、puppet-animation-2d（毒老板/火柴人）、viral-account-formula（爆款拆解）、tool-vetting-github（工具核查）、country-map-video（汽车样片）、blender-bpy-modeling（女人建模/雪谷）、style-prompt-framework（刚整理未实测）
 ⏳ 未实测：lighting-cinematography、voice-dubbing-ai、white-model-previz、scene-consistency、acting-emotion-control、combat-director、inner-monologue-chibi、whitelang-skill-index、sansanye-skill-index
+
+## 2026-12-18 补齐（共42个Skill）
+凡老师3个：character-designer-fan、video-realism-director、voice-prompt-designer。本地补同步19个：short-drama-scriptwriter、novel-outline/characters/script/art/staging/storyboard、character-refs、cinematic-director、midjourney_prompt、visual-image、visual-video、shot-director、depth-video-control、hair-cloth-simulation、director-skill-prompts、code-scene-snow-valley、photo-to-3d-pipeline、reference-intake-analysis。另 huajing-ai-index。
+
+## 2026-12-21 增量（121套目录筛选，共54个Skill）
+来源：shortdramaskills.com / UnderleveledBuilder/awesome-short-drama-skills 目录121个项目筛选，只取增量。报告：121套Skill筛选安装报告.md
+| 类 | Skill | 来源 | 状态 |
+|---|---|---|---|
+| 编剧单集 | short-drama-write | zenstory-ai/drama-skills（盲测写剧本胜出，只抽此1个） | ⏳未实测 |
+| 剪辑成片 | short-drama-edit | zenstory-ai/drama-skills（补剪辑节奏/混音/验收缺口） | ⏳未实测 |
+| 质检审查 | short-drama-review | zenstory-ai/drama-skills（跨镜连戏核查） | ⏳未实测 |
+| 台词去AI味 | human-writing | KKKKhazix/human-writing | ⏳未实测 |
+| 工业化编剧+机检 | short-drama-factory | lixiaoxiao9888-create/short-drama-factory（老李，骨架盲测前五） | ⏳未实测 |
+| Seedance提示词 | seedance2-prompt | dexhunter/seedance2-skill 中文版 | ⏳未实测 |
+| 资产台账 | ad-asset-bible | EVZheng-Lab/ad-asset-bible | ⏳未实测 |
