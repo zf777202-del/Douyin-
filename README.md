@@ -52,3 +52,19 @@
 | 工业化编剧+机检 | short-drama-factory | lixiaoxiao9888-create/short-drama-factory（老李，骨架盲测前五） | ⏳未实测 |
 | Seedance提示词 | seedance2-prompt | dexhunter/seedance2-skill 中文版 | ⏳未实测 |
 | 资产台账 | ad-asset-bible | EVZheng-Lab/ad-asset-bible | ⏳未实测 |
+
+## 2026-12-22 增量（共59个Skill）
+| 类 | Skill | 来源 | 状态 |
+|---|---|---|---|
+| 技能管理 | muse-skill-manager | zhenbai123/muse-skill-manager（MIT） | ✅只读盘点已跑（2026-12-22盘点73个Skill，报告Skill盘点报告.md）；⏳其inventory.py本体、面板与清理未实测，清理须用户确认 |
+
+## 2026-12-22~23 增量（共60个Skill）
+| 类 | Skill | 来源 | 状态 |
+|---|---|---|---|
+| 漫剧总控 | manju-master | 自建总控，10段路由（0选题扒剧→9发布运营） | ⏳未实测 |
+| 声音设计 | sound-design | 自建补缺 | ⏳未实测 |
+| 封面标题 | cover-title | 自建补缺 | ⏳未实测 |
+| 发布运营 | publish-ops | 自建补缺 | ⏳未实测 |
+| 3D人物设定 | character-sheet-3d | 3D风格人物智能体模板（逐人16:9设定页） | ⏳未实测 |
+
+增量合并：combat-director 合并漫画冲击帧+白气流轨迹线；camera-language-aigc 合并 MiniMax H3 动态运镜模板；acting-emotion-control 合并 zhouwei713/facial-expression-prompting（MIT）的动机五问/三轴控制/节拍时长/镜头配合与两种输出模式。均⏳未实测。
